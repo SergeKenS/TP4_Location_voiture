@@ -1,0 +1,36 @@
+creer A (45.509204,-73.568422) 4 0 ;
+reserver A 0j_01h00m A 1j_01h00m ;
+reserver A 0j_02h00m A 1j_02h00m ;
+reserver A 0j_03h00m A 1j_03h00m ;
+reserver A 0j_04h00m A 1j_04h00m ;
+reserver A 0j_05h00m A 1j_05h00m ;
+reserver A 0j_06h00m A 1j_06h00m ;
+
+reserver A 2j_01h00m A 3j_01h00m ;
+reserver A 2j_02h00m A 3j_02h00m ;
+reserver A 2j_03h00m A 3j_03h00m ;
+reserver A 2j_04h00m A 3j_04h00m ;
+reserver A 2j_05h00m A 3j_05h00m ;
+reserver A 2j_06h00m A 3j_06h00m ;
+
+reserver A 3j_01h00m A 4j_01h00m ;
+reserver A 3j_02h00m A 4j_02h00m ;
+reserver A 3j_03h00m A 4j_03h00m ;
+reserver A 3j_04h00m A 4j_04h00m ;
+reserver A 3j_05h00m A 4j_05h00m ;
+reserver A 3j_06h00m A 4j_06h00m ;
+
+reserver A 4j_01h00m A 5j_01h00m ;
+reserver A 4j_02h00m A 5j_02h00m ;
+reserver A 4j_03h00m A 5j_03h00m ;
+reserver A 4j_04h00m A 5j_04h00m ;
+reserver A 4j_05h00m A 5j_05h00m ;
+reserver A 4j_06h00m A 5j_06h00m ;
+
+reserver A 6j_01h00m A 7j_01h00m ;
+reserver A 6j_02h00m A 7j_02h00m ;
+reserver A 6j_03h00m A 7j_03h00m ;
+reserver A 6j_04h00m A 7j_04h00m ;
+reserver A 6j_05h00m A 7j_05h00m ;
+reserver A 6j_06h00m A 7j_06h00m ;
+
